@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [options]
@@ -34,7 +34,7 @@ dev = [
 ]
 docs = [
     { name = "egosplit-sknetwork" },
-    { name = "fstar" },
+    { name = "fstar-compare" },
     { name = "igraph" },
     { name = "ipykernel" },
     { name = "jupyterlab-pygments" },
@@ -72,7 +72,7 @@ dev = [
 ]
 docs = [
     { name = "egosplit-sknetwork", specifier = ">=0.0.4" },
-    { name = "fstar", git = "https://github.com/ryandewolfe33/fstar" },
+    { name = "fstar-compare", specifier = ">=0.0.3" },
     { name = "igraph", specifier = ">=1.0.0" },
     { name = "ipykernel" },
     { name = "jupyterlab-pygments", specifier = ">=0.1.1" },
@@ -723,12 +723,16 @@ wheels = [
 ]
 
 [[package]]
-name = "fstar"
-version = "0.0.2"
-source = { git = "https://github.com/ryandewolfe33/fstar#2eb354bf44bd6ff013d17bae6d5792236a44d007" }
+name = "fstar-compare"
+version = "0.0.3"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "scipy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/51/51/a94ba38df38bf0faaef3169720aa1e73f27f73a5654e881a049f22334cba/fstar_compare-0.0.3.tar.gz", hash = "sha256:6f514b70ebc755f573f1aaa7f1aed98c106e6456b4670e45a850c70e9d1775aa", size = 6157, upload-time = "2026-11-24T15:09:19.786Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c5/c3/ca1dad86f8da2e9d7dfb1ffb0a2e4c0da9fa949acca385448ae66716b4bc/fstar_compare-0.0.3-py3-none-any.whl", hash = "sha256:c5aac7e971f2903908755eeb31dcae53919c5c8413cd74542d3274a4ada68ec5", size = 6638, upload-time = "2026-11-24T15:09:18.793Z" },
 ]
 
 [[package]]
