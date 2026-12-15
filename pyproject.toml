@@ -43,7 +43,7 @@ all = [
 [dependency-groups]
 dev = [
     "prek",
-    "pytest>=8.3.4",
+    "pytest>=9.0.0",
     "pytest-cov>=6.0.0",
     "pytest-benchmark>=5.3.0",
     "ty>=0.0.80",
@@ -63,7 +63,7 @@ docs = [
     "scikit-network>=0.33.5",
     "partition-sknetwork>=0.0.4",
     "egosplit-sknetwork>=0.0.4",
-    "fstar",
+    "fstar-compare>=0.0.3",
 ]
 
 [project.urls]
@@ -79,11 +79,16 @@ exclude-newer = "14 days"
 [tool.uv.sources]
 fstar = { git = "https://github.com/ryandewolfe33/fstar" }
 
-[tool.pytest.ini_options]
+[tool.pytest]
 pythonpath = [
   "."
 ]
-addopts = ["--strict-markers"]
+addopts = [
+    "--strict-markers",
+    "--benchmark-warmup=on",
+    "--benchmark-warmup=on",
+    "--benchmark-warmup-iterations=10",
+]
 markers = [
     "integration: marks tests using external dependencies"
 ]
