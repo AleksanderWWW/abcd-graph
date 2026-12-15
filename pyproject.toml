@@ -63,7 +63,7 @@ docs = [
     "scikit-network>=0.33.5",
     "partition-sknetwork>=0.0.4",
     "egosplit-sknetwork>=0.0.4",
-    "fstar",
+    "fstar-compare>=0.0.3",
 ]
 
 [project.urls]
@@ -75,9 +75,6 @@ packages = ["abcd_graph"]
 
 [tool.uv]
 exclude-newer = "14 days"
-
-[tool.uv.sources]
-fstar = { git = "https://github.com/ryandewolfe33/fstar" }
 
 [tool.pytest.ini_options]
 pythonpath = [
